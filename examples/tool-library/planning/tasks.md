@@ -5,9 +5,9 @@ Next number: 012
 
 | ID | Task | Phase | Done when | Depends on | Conflicts | Status |
 |---|---|---|---|---|---|---|
-| TLB-SET-001 | Project setup and test command | First slice | The test command runs and passes | - | - | Done 2027-01-04 |
-| TLB-DAT-002 | Tables for tools, members and loans | First slice | The database is created from an empty folder | TLB-SET-001 | - | Done 2027-01-05 |
-| TLB-FEA-003 | Tool list page | First slice | Shows every tool and whether it is free | TLB-DAT-002 | - | Done 2027-01-06 |
+| TLB-SET-001 | Project setup and test command | First slice | The test command runs and passes | - | - | Done 2026-12-07 |
+| TLB-DAT-002 | Tables for tools, members and loans | First slice | The database is created from an empty folder | TLB-SET-001 | - | Done 2026-12-08 |
+| TLB-FEA-003 | Tool list page | First slice | Shows every tool and whether it is free | TLB-DAT-002 | - | Done 2026-12-09 |
 | TLB-FEA-004 | Borrow a tool | Lending | Two requests at the same moment give one loan | TLB-FEA-003 | TLB-FEA-005 | In progress |
 | TLB-FEA-005 | Return a tool | Lending | The tool shows as free again | TLB-FEA-003 | TLB-FEA-004 | To do |
 | TLB-FEA-006 | Late list | Lending | Shows only loans past their return date | TLB-DAT-002 | - | To do |

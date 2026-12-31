@@ -1,6 +1,6 @@
 # Plan: tool-library
 
-Status: agreed 2027-01-04
+Status: agreed 2026-12-07
 
 ## Goal
 
