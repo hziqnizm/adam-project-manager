@@ -87,7 +87,7 @@ It also finds mistakes in the list, such as a number used twice or two tasks tha
 
 ## Does it help?
 
-I ran four project tasks with and without the skills, two times each, on Claude Sonnet 5.6. Each run was scored on six yes-or-no checks.
+Four project tasks were run with and without the skills, two times each, on Claude Sonnet 5.6. Each run was scored on six yes-or-no checks.
 
 | Task for the agent | With skills | Without skills |
 |---|---|---|
@@ -99,7 +99,7 @@ I ran four project tasks with and without the skills, two times each, on Claude 
 
 The largest gain was in running agents in parallel. For reviewing, the model did just as well without the skills. Runs with the skills cost about 40% more and took about 50% longer.
 
-This is a small test that I designed myself, so read it as a direction and not as proof. The [evaluation folder](evals/README.md) has the method, the limits, every answer and every score.
+This is a small test, designed by the author of the skills, so read it as a direction and not as proof. The [evaluation folder](evals/README.md) has the method, the limits, every answer and every score.
 
 ## Limits
 
@@ -116,7 +116,7 @@ evals/      scenarios, answers and scores
 tests/      tests for the status script: python -m unittest discover tests
 ```
 
-[CCPM](https://github.com/automazeio/ccpm) gave me the idea of keeping a script for status checks and marking tasks that conflict. If you want your tasks as GitHub Issues, look there.
+The status script and the conflict column are inspired by [CCPM](https://github.com/automazeio/ccpm). If you want your tasks as GitHub Issues, look there.
 
 ## License
 
