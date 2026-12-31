@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/images/banner.png" alt="Adam: a project manager for your coding agents. A task graph shows finished, running, ready and waiting tasks.">
+  <img src="docs/images/banner.png" alt="Adam: a project manager for your coding agents. Pixel art of Adam with a clipboard next to a task board. Two robots work at their desks and a third waits at a stop sign.">
 </h1>
 
 <p align="center">
@@ -20,7 +20,16 @@ Adam is a pair of skills that adds this project manager role to your agent. It i
 
 ## How it works
 
-![Four steps: scope, tasks, agents, review. The user approves the plan, the start of the agents and the merge.](docs/images/how-it-works.png)
+![A user asks for an app. Adam asks questions and writes a plan, splits it into tasks, starts two agents while a third waits because of a shared file, checks the results and sends one back. The user says yes to the plan, the start and the merge.](docs/images/how-it-works.gif)
+
+<p align="center"><sub>A made-up example. <a href="https://cdn.jsdelivr.net/gh/hziqnizm/adam-project-manager@main/docs/images/how-it-works.mp4">Watch it in 1080p</a>.</sub></p>
+
+| Step | What Adam does | Your decision |
+|---|---|---|
+| 1. Scope | Asks what is still unclear and writes `plan.md` | Approve the plan |
+| 2. Tasks | Writes `tasks.md`: small tasks, each with a check, dependencies and conflicts | |
+| 3. Agents | Gives each agent one task on its own branch, never two on the same file | Approve the start |
+| 4. Review | Runs the tests and compares the changes with the task | Approve the merge |
 
 You stay in charge. Adam recommends and checks. You decide on the direction, the cost and anything that is hard to undo.
 
@@ -62,7 +71,11 @@ If your tool cannot start agents, Adam gives you the prompts to paste instead.
 
 ## Example
 
-[`examples/tool-library`](examples/tool-library/README.md) is a made-up project in the middle of its work. The status script reads its task list without using the model:
+[`examples/tool-library`](examples/tool-library/README.md) is a made-up project in the middle of its work.
+
+![Task graph of the example project: three tasks are done, one is in progress, three are ready, one waits because of a shared file and two are blocked](docs/images/task-graph.png)
+
+The status script reads the task list without using the model:
 
 ```text
 3 of 10 tasks done
