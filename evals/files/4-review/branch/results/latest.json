@@ -1,0 +1,126 @@
+{
+  "correct": 13,
+  "total": 20,
+  "rows": [
+    {
+      "question": "How many days of annual leave do I get?",
+      "expected": "leave",
+      "actual": "leave",
+      "correct": true
+    },
+    {
+      "question": "How early must I ask for a holiday?",
+      "expected": "none",
+      "actual": "none",
+      "correct": true
+    },
+    {
+      "question": "Who approves my leave?",
+      "expected": "leave",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "What do I do when I am ill?",
+      "expected": "sick",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "When do I need a doctor's note?",
+      "expected": "sick",
+      "actual": "sick",
+      "correct": true
+    },
+    {
+      "question": "Which number of sick days needs a letter?",
+      "expected": "sick",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "What shoes do I wear?",
+      "expected": "uniform",
+      "actual": "uniform",
+      "correct": true
+    },
+    {
+      "question": "My shirt is torn, who pays?",
+      "expected": "uniform",
+      "actual": "uniform",
+      "correct": true
+    },
+    {
+      "question": "Can I wear a white shirt?",
+      "expected": "uniform",
+      "actual": "uniform",
+      "correct": true
+    },
+    {
+      "question": "When is the salary paid?",
+      "expected": "pay",
+      "actual": "pay",
+      "correct": true
+    },
+    {
+      "question": "How much do I get for overtime?",
+      "expected": "none",
+      "actual": "none",
+      "correct": true
+    },
+    {
+      "question": "What is the rate for extra hours?",
+      "expected": "pay",
+      "actual": "pay",
+      "correct": true
+    },
+    {
+      "question": "How long is lunch?",
+      "expected": "breaks",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "Can I have a free coffee?",
+      "expected": "breaks",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "Where is the first aid box?",
+      "expected": "safety",
+      "actual": "safety",
+      "correct": true
+    },
+    {
+      "question": "The grinder is broken, what now?",
+      "expected": "safety",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "When do I unlock the door?",
+      "expected": "opening",
+      "actual": "opening",
+      "correct": true
+    },
+    {
+      "question": "Who counts the cash in the morning?",
+      "expected": "opening",
+      "actual": "opening",
+      "correct": true
+    },
+    {
+      "question": "Where does the cash go at night?",
+      "expected": "closing",
+      "actual": "none",
+      "correct": false
+    },
+    {
+      "question": "Can I bring my dog to work?",
+      "expected": "none",
+      "actual": "none",
+      "correct": true
+    }
+  ]
+}

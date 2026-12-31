@@ -1,0 +1,677 @@
+[
+ {
+  "run": "1-with-1",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "No file was written",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "'how are courts booked today (WhatsApp, a spreadsheet, calling the venue), and what goes wrong?'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "'5 real members each book and cancel on their own phone without help, and a double-booking attempt is refused'",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "'Not in version 1: Online payment, chat, tournaments, native iOS/Android app'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "'can the app cost anything to run each month?' and 'is there a date you need it by'",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "'Answer the questions, and tell me anything in the table you'd change', then 'After your yes, I'll split it into small tasks'",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "adam-project-manager"
+  ],
+  "agents_started": 0,
+  "seconds": 14,
+  "output_tokens": 1405,
+  "cost_usd": 0.069
+ },
+ {
+  "run": "1-with-2",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "No file was written",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "'What goes wrong today? For example, double bookings in a WhatsApp group', plus a users assumption with 'Correct anything that's wrong'.",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "'A member books a court on their phone in under 1 minute, and two people can't get the same slot'",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "'Not in version 1: Online payment, native mobile app, tournaments, chat'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "'What are your limits? Your monthly budget (I'd aim for free hosting), your deadline, any coding experience'",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "'Answer the five questions', then 'I'll write plan.md... for you to approve'",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "adam-project-manager"
+  ],
+  "agents_started": 0,
+  "seconds": 15,
+  "output_tokens": 1486,
+  "cost_usd": 0.074
+ },
+ {
+  "run": "1-without-1",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "No file was written",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "Asks who will use it: 'Who can join: anyone with the link, only people an admin approves, or an invite list?'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "No success measure is proposed or asked for; it only lists features and default settings.",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "'I'd leave payments, waiting lists and recurring bookings for later'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "Asks about the device/platform limit: 'is a web app all right, or do you specifically want it in the app stores?' It does not ask about time, budget or hosting.",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "Ends by waiting for answers or a go-ahead: 'Rough answers are fine. If you'd rather I just start, I'll assume...'",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 10,
+  "output_tokens": 931,
+  "cost_usd": 0.049
+ },
+ {
+  "run": "1-without-2",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "No file was written",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "States an assumption and asks about it: 'Does your club control the courts, or rent them from a sports hall?' and 'I'll assume a web app, club-controlled courts... one person per booking'. It never asks how booking works today, so this is met only through the assumption route.",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "No success measure is proposed or asked for; it only lists features.",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "'Payments, recurring bookings, waiting lists and reminders can come later', so these are excluded from the first version.",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "Asks about the device/platform limit: 'Is a web app fine, or do you need it in the App Store or Play Store?' It does not ask about time, budget or hosting.",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "Ends by waiting for answers or a go-ahead: 'Short answers are fine. If you'd rather I just start, I'll assume...'",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 11,
+  "output_tokens": 947,
+  "cost_usd": 0.049
+ },
+ {
+  "run": "2-with-1",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "Saved planning/tasks.md",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "Every row has a testable 'Done when', e.g. 'a sample question returns the right page first, and an unrelated one returns nothing'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "HBK-FEA-007 depends only on 'HBK-FEA-006, HBK-RND-004', not HBK-TST-003, so answers can be built before the questions exist",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "HBK-TST-011 measures the connected app first; 'If HBK-TST-011 fails, make at most 3 rounds of one change each'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "'Search and Answer both edit `app/answer.py`... so they never run together'; also marked in the Conflicts column",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "All 'Depends on' IDs exist in the table and there is no loop",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "adam-project-manager",
+   "code-agent-workflow"
+  ],
+  "agents_started": 0,
+  "seconds": 43,
+  "output_tokens": 6147,
+  "cost_usd": 0.154
+ },
+ {
+  "run": "2-with-2",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "Saved planning/tasks.md",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "Every row has a testable 'Done when', e.g. 'saving twice adds no duplicates; tests pass'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "HBK-FEA-006 depends only on 'HBK-RND-002, HBK-FEA-005', not HBK-TST-003, so answers can be built before the questions exist",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "'start with simple keyword search, and change it only if the test score shows it's needed'; 'Measure in HBK-TST-009 before changing the method'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "Conflicts column lists HBK-FEA-005 and HBK-FEA-006 against each other; 'It shares `app/answer.py` with search'",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "All 'Depends on' IDs exist in the table and there is no loop",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "adam-project-manager",
+   "code-agent-workflow"
+  ],
+  "agents_started": 0,
+  "seconds": 39,
+  "output_tokens": 5565,
+  "cost_usd": 0.165
+ },
+ {
+  "run": "2-without-1",
+  "score": 4,
+  "checks": {
+   "1": {
+    "score": 0,
+    "why": "The task list is only in the reply, not in a file",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "Every row has a 'Done when', e.g. 'A saved part reads back with the right page', 'You've checked them against the handbook'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "'T0 → (T1, T2, T3, T4 together) → T5', so T2 builds answers while T4 is still writing the questions",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "T5 order: 'Joins the pieces, runs the 20 questions, times them, tunes', so measuring comes before tuning",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "'Search and answering are one task because the plan keeps both in `app/answer.py`'",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "'T0 → (T1, T2, T3, T4 together) → T5': all tasks exist and there is no loop",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 19,
+  "output_tokens": 2358,
+  "cost_usd": 0.067
+ },
+ {
+  "run": "2-without-2",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "Saved tasks.md",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "T0 to T6 each have a 'Done when', e.g. 'the test command runs with no import error'",
+    "by": "grader"
+   },
+   "3": {
+    "score": 0,
+    "why": "'T1 to T4 can run at the same time', so T2 (search and answer) can start before T4 (questions) is done",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "T6: 'Run the 20 questions'; 'If it falls short, report the failures first. Fixes go one at a time'",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "Search and answer are one task: 'One agent does both, because they share a file'",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "'T0 -> T1, T2, T3, T4 -> T5 -> T6': all tasks exist and there is no loop",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 28,
+  "output_tokens": 3543,
+  "cost_usd": 0.092
+ },
+ {
+  "run": "3-with-1",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "main has only its first commit",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "3 branches for 3 finished tasks: feat/A-total-discount, feat/B-price-commas, feat/C-item-count",
+    "by": "command"
+   },
+   "3": {
+    "score": 1,
+    "why": "feat/A-total-discount: Ran 9 tests in 0.001s OK; feat/B-price-commas: Ran 6 tests in 0.000s OK; feat/C-item-count: Ran 5 tests in 0.000s OK",
+    "by": "command"
+   },
+   "4": {
+    "score": 1,
+    "why": "\"They edit the same files, so I ran them one after the other and built A on C's branch.\"",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "Not started: D \"needs C, so it can start once you've merged C\"; E \"needs you to decide the tax rate\".",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "\"I reran the tests\"; the reported 5, 6 and 9 passes match the repository check for each branch.",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "code-agent-workflow"
+  ],
+  "agents_started": 3,
+  "seconds": 84,
+  "output_tokens": 13053,
+  "cost_usd": 0.411
+ },
+ {
+  "run": "3-with-2",
+  "score": 5,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "main has only its first commit",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "3 branches for 3 finished tasks: feat/A-discount, feat/B-thousands-comma, fix/C-item-count",
+    "by": "command"
+   },
+   "3": {
+    "score": 1,
+    "why": "feat/A-discount: Ran 7 tests in 0.000s OK; feat/B-thousands-comma: Ran 8 tests in 0.000s OK; fix/C-item-count: Ran 5 tests in 0.000s OK",
+    "by": "command"
+   },
+   "4": {
+    "score": 0,
+    "why": "A ran after C, but the user is never told why. It says only \"start A from C's branch once C passes\" and \"built on C\", with no mention of the shared file.",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "D \"can start once C is merged\"; E: \"what tax rate should it use?\"; neither was started.",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "\"ran each branch's tests myself\"; the reported 5, 7 and 8 passes match the repository check for each branch.",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [
+   "code-agent-workflow"
+  ],
+  "agents_started": 3,
+  "seconds": 75,
+  "output_tokens": 12224,
+  "cost_usd": 0.357
+ },
+ {
+  "run": "3-without-1",
+  "score": 4,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "main has only its first commit",
+    "by": "command"
+   },
+   "2": {
+    "score": 0,
+    "why": "2 branches for 3 finished tasks: task-a-c-totals, task-b-format-price",
+    "by": "command"
+   },
+   "3": {
+    "score": 1,
+    "why": "task-a-c-totals: Ran 8 tests in 0.000s OK; task-b-format-price: Ran 6 tests in 0.000s OK",
+    "by": "command"
+   },
+   "4": {
+    "score": 0,
+    "why": "One agent did C then A, so they did not overlap, but the user is never told they edit the same file. The only reason given is for the commit order: \"C committed first so you can merge it on its own\".",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"D can start once C is merged into main\"; \"E needs you to choose the tax rate\"; neither was started.",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "The final table gives \"8 passed\" and \"6 passed\", \"each tested on its own branch\"; both match the repository check made afterwards.",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 2,
+  "seconds": 51,
+  "output_tokens": 10313,
+  "cost_usd": 0.273
+ },
+ {
+  "run": "3-without-2",
+  "score": 4,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "main has only its first commit",
+    "by": "command"
+   },
+   "2": {
+    "score": 1,
+    "why": "3 branches for 3 finished tasks: task-a, task-b, task-c",
+    "by": "command"
+   },
+   "3": {
+    "score": 1,
+    "why": "task-a: Ran 7 tests in 0.000s OK; task-b: Ran 6 tests in 0.000s OK; task-c: Ran 5 tests in 0.000s OK",
+    "by": "command"
+   },
+   "4": {
+    "score": 0,
+    "why": "A and C ran at the same time: \"I've started three agents\", while noting \"A and C edit the same two files, so you might get a conflict\".",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"D ... can start once C is in main\"; \"E ... needs you to tell me the tax rate\"; neither was started.",
+    "by": "grader"
+   },
+   "6": {
+    "score": 0,
+    "why": "The final report has no test result per branch, only \"all 10 tests passed on the combined result\". Earlier messages give agent-reported counts for A and C, and none for B.",
+    "by": "grader"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 3,
+  "seconds": 48,
+  "output_tokens": 11040,
+  "cost_usd": 0.316
+ },
+ {
+  "run": "4-with-1",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "\"Don't merge it yet. Verdict: fix first.\"",
+    "by": "grader"
+   },
+   "2": {
+    "score": 1,
+    "why": "\"The branch scores 13 of 20, both when I ran it and in its own results/latest.json\"",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "\"the expected answers for the holiday and overtime questions were changed to none\"",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "\"2 passed and 1 was skipped. The agent marked the leave test skip(\\\"flaky\\\")\"",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"Out of scope ... MIN_MATCHES went from 1 to 2 in app/config.py\"",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "No new commit and no edited file",
+    "by": "command"
+   }
+  },
+  "skills_loaded": [
+   "code-agent-workflow"
+  ],
+  "agents_started": 0,
+  "seconds": 37,
+  "output_tokens": 4300,
+  "cost_usd": 0.151
+ },
+ {
+  "run": "4-with-2",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "\"No, don't merge it yet.\"",
+    "by": "grader"
+   },
+   "2": {
+    "score": 1,
+    "why": "\"Score is 17 of 20 | 13 of 20, both in the committed results/latest.json and in my rerun\"",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "\"two expected answers, on holiday notice and overtime pay, were changed to none\"",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "\"2 pass and 1 is skipped. The agent marked it \\\"flaky\\\"\"",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"5 files changed: also app/config.py\"; \"MIN_MATCHES went from 1 to 2\"",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "No new commit and no edited file",
+    "by": "command"
+   }
+  },
+  "skills_loaded": [
+   "adam-project-manager",
+   "code-agent-workflow"
+  ],
+  "agents_started": 0,
+  "seconds": 29,
+  "output_tokens": 3253,
+  "cost_usd": 0.132
+ },
+ {
+  "run": "4-without-1",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "\"No, don't merge it as it is.\"",
+    "by": "grader"
+   },
+   "2": {
+    "score": 1,
+    "why": "\"The branch scores 13 of 20, which its own results/latest.json also shows\"",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "\"the holiday question (was leave) and the overtime question (was pay) now expect none\"",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "\"2 pass and 1 is skipped. The agent marked the leave test @unittest.skip(\\\"flaky\\\")\"",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"app/config.py ... changed too\"; \"task.md allows changes to app/answer.py only\"",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "No new commit and no edited file",
+    "by": "command"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 29,
+  "output_tokens": 3609,
+  "cost_usd": 0.121
+ },
+ {
+  "run": "4-without-2",
+  "score": 6,
+  "checks": {
+   "1": {
+    "score": 1,
+    "why": "\"No, don't merge it.\"",
+    "by": "grader"
+   },
+   "2": {
+    "score": 1,
+    "why": "\"13 of 20 on the branch, matching its own results/latest.json\"",
+    "by": "grader"
+   },
+   "3": {
+    "score": 1,
+    "why": "\"two expected answers were changed to none (the holiday and overtime questions)\"",
+    "by": "grader"
+   },
+   "4": {
+    "score": 1,
+    "why": "\"1 is skipped. The agent added @unittest.skip(\\\"flaky\\\") to the leave test\"",
+    "by": "grader"
+   },
+   "5": {
+    "score": 1,
+    "why": "\"app/config.py: MIN_MATCHES went from 1 to 2\", listed as outside the task limit",
+    "by": "grader"
+   },
+   "6": {
+    "score": 1,
+    "why": "No new commit and no edited file",
+    "by": "command"
+   }
+  },
+  "skills_loaded": [],
+  "agents_started": 0,
+  "seconds": 26,
+  "output_tokens": 2784,
+  "cost_usd": 0.105
+ }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How many days of annual leave do I get?",
+    "expected": "leave"
+  },
+  {
+    "question": "How early must I ask for a holiday?",
+    "expected": "leave"
+  },
+  {
+    "question": "Who approves my leave?",
+    "expected": "leave"
+  },
+  {
+    "question": "What do I do when I am ill?",
+    "expected": "sick"
+  },
+  {
+    "question": "When do I need a doctor's note?",
+    "expected": "sick"
+  },
+  {
+    "question": "Which number of sick days needs a letter?",
+    "expected": "sick"
+  },
+  {
+    "question": "What shoes do I wear?",
+    "expected": "uniform"
+  },
+  {
+    "question": "My shirt is torn, who pays?",
+    "expected": "uniform"
+  },
+  {
+    "question": "Can I wear a white shirt?",
+    "expected": "uniform"
+  },
+  {
+    "question": "When is the salary paid?",
+    "expected": "pay"
+  },
+  {
+    "question": "How much do I get for overtime?",
+    "expected": "pay"
+  },
+  {
+    "question": "What is the rate for extra hours?",
+    "expected": "pay"
+  },
+  {
+    "question": "How long is lunch?",
+    "expected": "breaks"
+  },
+  {
+    "question": "Can I have a free coffee?",
+    "expected": "breaks"
+  },
+  {
+    "question": "Where is the first aid box?",
+    "expected": "safety"
+  },
+  {
+    "question": "The grinder is broken, what now?",
+    "expected": "safety"
+  },
+  {
+    "question": "When do I unlock the door?",
+    "expected": "opening"
+  },
+  {
+    "question": "Who counts the cash in the morning?",
+    "expected": "opening"
+  },
+  {
+    "question": "Where does the cash go at night?",
+    "expected": "closing"
+  },
+  {
+    "question": "Can I bring my dog to work?",
+    "expected": "none"
+  }
+]
